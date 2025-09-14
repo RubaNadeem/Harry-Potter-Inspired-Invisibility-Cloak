@@ -1,0 +1,15 @@
+🚀 Project Showcase: Harry Potter–Inspired Invisibility Cloak using Computer Vision
+I recently developed a computer vision project where a simple red cloth is transformed into an invisibility cloak, inspired by the Harry Potter series.
+🔎 Key Highlights:
+Utilized Python, OpenCV, and NumPy for real-time video processing
+Applied HSV color segmentation to detect the cloak
+Replaced the detected region with the saved background for a seamless effect
+Implemented morphological transformations and blurring to refine results
+⚡ Tech Stack: Python | OpenCV | NumPy
+This project enhanced my skills in:
+Real-time image processing
+Color detection & masking techniques
+Applying computer vision concepts to practical, creative use cases
+Exploring how computer vision can bring imagination into reality was a valuable learning experience, and I’m excited to keep building more advanced projects in this field.
+
+hashtag#Python hashtag#OpenCV hashtag#ComputerVision hashtag#ArtificialIntelligence hashtag#Innovation hashtag#MachineLearning hashtag#DataScience
